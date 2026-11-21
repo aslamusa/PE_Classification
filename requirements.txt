@@ -1,0 +1,19 @@
+# Install a torch build that matches your CUDA version first (https://pytorch.org).
+# The exact package versions of every training run are written to its log file (OUTPUT/logs/).
+torch
+timm
+albumentations
+opencv-python
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+tqdm
+nibabel
+pydicom
+# only for the `lung-mask` stage
+lungmask
+# only for the efficiency measurements
+thop
